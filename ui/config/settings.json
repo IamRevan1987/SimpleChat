@@ -1,0 +1,25 @@
+{
+    "app_name": "SimpleChat",
+    "version": "1.0.0",
+    "theme": "holocron_dark",
+    "tts": {
+        "enabled": true,
+        "speed": 1.0,
+        "volume": 1.0,
+        "voice_model": "jenny.onnx"
+    },
+    "llm": {
+        "model": "llama3.2:1b",
+        "temperature": 0.2,
+        "context_window": 4096,
+        "system_prompt": "You are SimpleCore, a helpful AI assistant. You are running in a local environment. Keep your answers concise and helpful."
+    },
+    "memory": {
+        "max_history": 20,
+        "recursive_summary_trigger": 10
+    },
+    "rag": {
+        "enabled": true,
+        "api_url": "http://localhost:8000"
+    }
+}

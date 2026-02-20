@@ -1,0 +1,150 @@
+/* Main Window Background */
+QMainWindow {
+    background-color: #0d1117; /* Deep Holocron Blue/Black */
+    color: #c9d1d9;
+    font-family: "Segoe UI", "Roboto", "Helvetica Neue", sans-serif;
+}
+
+/* Sidebar */
+#sidebar {
+    background-color: #161b22;
+    border-right: 1px solid #30363d;
+    min-width: 60px;
+    max-width: 60px;
+}
+
+QPushButton#sidebarButton {
+    background-color: transparent;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+QPushButton#sidebarButton:hover {
+    background-color: #21262d;
+    border: 1px solid #58a6ff; /* Neon Blue Accent */
+}
+
+/* Central Chat Area */
+#chatArea {
+    background-color: #0d1117;
+}
+
+QTextEdit#chatDisplay {
+    background-color: #0d1117;
+    border: none;
+    padding: 20px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Input Area */
+QFrame#inputContainer {
+    background-color: #161b22;
+    border-top: 1px solid #30363d;
+    padding: 5px; /* Reduced padding */
+}
+
+QTextEdit#inputField {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    color: #c9d1d9;
+    padding: 8px;
+    font-size: 13px; /* Slightly smaller font */
+}
+
+QTextEdit#inputField:focus {
+    border: 1px solid #58a6ff;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #238636; /* GitHub Green / Success */
+    color: white;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: bold;
+    border: 1px solid rgba(27, 31, 35, 0.15);
+}
+
+QPushButton:hover {
+    background-color: #2ea043;
+}
+
+QPushButton:pressed {
+    background-color: #238636; 
+}
+
+QPushButton#stopButton {
+    background-color: #da3633; /* Danger Red */
+}
+
+QPushButton#stopButton:hover {
+    background-color: #f85149;
+}
+
+QPushButton#clearButton {
+    background-color: #1f6feb; /* Action Blue */
+}
+
+/* Right Panel */
+#rightPanel {
+    background-color: #161b22;
+    border-left: 1px solid #30363d;
+    padding: 15px;
+    min-width: 250px;
+    max-width: 300px;
+}
+
+QLabel#panelTitle {
+    color: #58a6ff;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    border: none;
+    background: #0d1117;
+    width: 10px;
+    margin: 0px 0px 0px 0px;
+}
+QScrollBar::handle:vertical {
+    background: #30363d;
+    min-height: 20px;
+    border-radius: 5px;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+/* Sliders */
+QSlider::groove:horizontal {
+    border: 1px solid #30363d;
+    height: 8px;
+    background: #0d1117;
+    margin: 2px 0;
+    border-radius: 4px;
+}
+
+QSlider::handle:horizontal {
+    background: #58a6ff;
+    border: 1px solid #58a6ff;
+    width: 18px;
+    height: 18px;
+    margin: -5px 0;
+    border-radius: 9px;
+}
+
+/* AI Response Text */
+.ai-message {
+    color: #39ff14; /* Neon Bright Green */
+    font-weight: bold;
+}
+
+/* User Message Text */
+.user-message {
+    color: #c9d1d9;
+}

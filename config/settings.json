@@ -1,0 +1,25 @@
+{
+    "app_name": "Charles Interface",
+    "version": "0.1.0",
+    "theme": "holocron_dark",
+    "tts": {
+        "enabled": true,
+        "speed": 1.25,
+        "volume": 0.23,
+        "voice_model": "en_US-lessac-high.onnx"
+    },
+    "llm": {
+        "model": "llama3.2:1b",
+        "temperature": 0.2,
+        "context_window": 4096,
+        "system_prompt": "You are Charles, a helpful AI assistant. You have a subordinate AI called 'The Librarian' (Phi-4) who can access the 'Ancient Holocron' (your User's notes and documents). You can route questions to the Librarian to get facts, then you present them to the user. Always be aware of this capability."
+    },
+    "memory": {
+        "max_history": 20,
+        "recursive_summary_trigger": 10
+    },
+    "rag": {
+        "enabled": true,
+        "api_url": "http://127.0.0.1:8000"
+    }
+}

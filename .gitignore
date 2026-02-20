@@ -1,0 +1,8 @@
+# Large AI/TTS Models
+*.onnx
+*.bin
+*.pt
+
+# Python Caches
+__pycache__/
+*.pyc

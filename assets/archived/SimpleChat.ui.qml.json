@@ -1,0 +1,150 @@
+/*
+This is a UI file (.ui.qml) that is intended to be edited in Qt Design Studio only.
+It is supposed to be strictly declarative and only uses a subset of QML. If you edit
+this file manually, you might introduce QML code that is not supported by Qt Design Studio.
+Check out https://doc.qt.io/qtcreator/creator-quick-ui-forms.html for details on .ui.qml files.
+*/
+
+import QtQuick
+import QtQuick.Controls
+import Simple_Chat
+
+Rectangle {
+    id: rectangle
+    width: Constants.width
+    height: Constants.height
+    color: "#000000"
+
+
+    ScrollView {
+        id: scrollView
+        x: 19
+        y: 66
+        width: 442
+        height: 289
+    }
+
+    TextArea {
+        id: textArea
+        x: 19
+        y: 378
+        width: 442
+        height: 125
+        placeholderText: qsTr("Text Area")
+    }
+
+    Button {
+        id: button1
+        width: 80
+        height: 52
+        text: qsTr("Stop")
+        anchors.verticalCenter: parent.verticalCenter
+        icon.color: "#eaeaea"
+        highlighted: false
+        Connections {
+            target: button1
+            function onClicked() { animation.start() }
+        }
+        checkable: true
+        anchors.verticalCenterOffset: 215
+        anchors.horizontalCenterOffset: 70
+        anchors.horizontalCenter: parent.horizontalCenter
+    }
+
+    Button {
+        id: button3
+        text: qsTr("Play Last")
+        anchors.verticalCenter: parent.verticalCenter
+        icon.color: "#eaeaea"
+        highlighted: false
+        Connections {
+            target: button3
+            function onClicked() { animation.start() }
+        }
+        checkable: true
+        anchors.verticalCenterOffset: 215
+        anchors.horizontalCenterOffset: 169
+        anchors.horizontalCenter: parent.horizontalCenter
+    }
+
+    Button {
+        id: button2
+        width: 80
+        height: 52
+        text: qsTr("Send")
+        anchors.verticalCenter: parent.verticalCenter
+        icon.color: "#eaeaea"
+        highlighted: false
+        Connections {
+            target: button2
+            function onClicked() { animation.start() }
+        }
+        checkable: true
+        anchors.verticalCenterOffset: 215
+        anchors.horizontalCenterOffset: -181
+        anchors.horizontalCenter: parent.horizontalCenter
+    }
+
+    Slider {
+        id: slider
+        x: 19
+        y: 584
+        value: 0.5
+    }
+
+    Slider {
+        id: slider1
+        x: 261
+        y: 584
+        value: 0.5
+    }
+
+    ProgressBar {
+        id: progressBar
+        x: 261
+        y: 354
+        width: 200
+        height: 19
+        value: 0.5
+    }
+
+    Button {
+        id: button
+        x: 379
+        y: 8
+        text: qsTr("Exit")
+    }
+
+    Text {
+        id: text1
+        x: 19
+        y: 20
+        color: "#eaeaea"
+        text: qsTr("Simple Chat")
+        font.pixelSize: 24
+        font.family: "Verdana"
+    }
+
+    Button {
+        id: button4
+        width: 148
+        height: 52
+        text: qsTr("Clear memory")
+        anchors.verticalCenter: parent.verticalCenter
+        icon.color: "#eaeaea"
+        highlighted: false
+        Connections {
+            target: button4
+            function onClicked() { animation.start() }
+        }
+        checkable: true
+        anchors.verticalCenterOffset: 215
+        anchors.horizontalCenterOffset: -61
+        anchors.horizontalCenter: parent.horizontalCenter
+    }
+    states: [
+        State {
+            name: "clicked"
+        }
+    ]
+}
